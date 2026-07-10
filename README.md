@@ -1,0 +1,35 @@
+﻿# Better Cauldron
+
+Better Cauldron is a standalone Minecraft datapack from the Ketket collection.
+
+## Quick Links
+
+- GitHub: https://github.com/Ketket-s-Datapacks/datapack-better-cauldrons
+- Modrinth: https://modrinth.com/datapack/ketkets-better-cauldrons
+- Portal: https://github.com/Ketket-s-Datapacks/ketketdatapacks
+
+## About
+
+This repository contains the standalone source for Better Cauldron.
+
+- Namespace: $(@{name=Better Cauldron; source_folder=Better Cauldron; target_repository=datapack-better-cauldrons; namespace=ketket_bcauldron; modrinth_slug=ketkets-better-cauldrons}.namespace)
+- Pack description: ÂÂKetket'sÂ Better CauldronsÂ
+- Compatibility note: ÂOnly work with +1.21
+
+## Installation
+
+1. Download the latest release from GitHub Releases or Modrinth.
+2. Place the zip file into your world's datapacks folder.
+3. Run /reload in game.
+4. Confirm the datapack loaded successfully.
+
+## Release Flow
+
+Releases for this datapack are published to both GitHub and Modrinth.
+
+- GitHub is used for source history and release assets.
+- Modrinth is used for public datapack distribution.
+
+## Support
+
+Use the issue tracker in this repository for bugs, compatibility problems, and feature requests.
